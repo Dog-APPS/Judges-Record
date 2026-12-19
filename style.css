@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#0f1424;color:#e8ecf8;font:16px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:0 auto;padding:12px 14px 40px}
+h1,h2{font-family:Georgia,serif;margin:0}h1{font-size:26px}h2{font-size:20px;margin-bottom:10px}
+header{display:flex;justify-content:space-between;align-items:center;margin:8px 0 12px}
+.pill{border:1px solid #2a3252;border-radius:99px;padding:3px 12px;font-size:13px;color:#8e9ac0}
+nav{display:flex;gap:6px;margin-bottom:12px}nav button{flex:1;padding:9px 4px;border-radius:12px;border:1px solid #2a3252;background:#1a2139;color:#8e9ac0;font:inherit;font-size:14px}nav .on{border-color:#7b9cff;color:#fff}
+.card{background:#1a2139;border:1px solid #2a3252;border-radius:18px;padding:16px;margin-bottom:14px}
+.warn{border-color:#ff5c70}.warn p{margin:4px 0;color:#ffb3bd}
+.mut{color:#8e9ac0;font-size:14px}.ph{color:#ff5c70}
+label{display:block;color:#8e9ac0;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;background:#0f1424;color:#e8ecf8;border:1px solid #2a3252;border-radius:12px;padding:11px;font:inherit}
+.br{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.br select:first-child{grid-column:1/3}
+button.go{width:100%;margin-top:14px;padding:13px;border:0;border-radius:12px;background:#7b9cff;color:#0f1424;font:inherit;font-weight:700}
+button.ghost{margin-top:10px;padding:8px 12px;border-radius:12px;border:1px solid #2a3252;background:none;color:#8e9ac0;font:inherit}
+.row{display:flex;justify-content:space-between;gap:10px;border:1px solid #2a3252;border-radius:12px;padding:10px 12px;margin:6px 0}.row.ok{border-color:#4fd18b}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center}.top select{width:auto}
+.ring{width:210px;display:block;margin:6px auto}.big{font:40px Georgia,serif;fill:#e8ecf8}.sm{font-size:12px;fill:#8e9ac0}
+.item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #2a3252}.item small{display:block;color:#8e9ac0}
+textarea{height:200px;font:13px ui-monospace,monospace}details{margin-top:8px;color:#8e9ac0;font-size:14px}code{color:#7b9cff}
